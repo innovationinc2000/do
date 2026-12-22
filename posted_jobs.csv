@@ -1,4 +1,38 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+"Senior AI Engineer (Remote, Santo Domingo)",Full-time,,1 - 2 Years,República Dominicana,Advertising Services,2026-12-20,2027-03-22,"Blacksmith Agency Engineering Full time, your only job Remote (Latin America and South Africa)About The Role Blacksmith Agency is building AI into every part of how we work. As Senior AI Engineer at Blacksmith, you own and ship our internal automation roadmap: production LLM and agent systems that real people on our team use every day. This is a builder role, not research. You will not train models. We hire engineers who have already shipped an LLM system to production and can walk us through it in detail: what it did, how it was built, what broke and what they changed. This is a full-time seat and it has to be your only job. What You Will Build Agents and workflows with tool use and function calling on Anthropic and Open AI, with a framework or plain APIs. Evals that prove a change made things better, and guardrails that stop a model taking a wrong or unsafe action. Integrations connecting Word Press, Figma, Google Workspace, Slack and our internal systems, including MCP servers. Internal tools that take measurable hours off delivery, sales operations and project management. What You Bring 2+ years building production software in Python or Type Script / Node. js. At least one LLM or agent system you built yourself that ran in production with real users. Hands-on tool use, evals and failure handling: validating model output, retries, human approval. REST APIs, webhooks and cloud deployment. Strong spoken English. You will talk through technical decisions on live calls with a US team. Not a fit if You freelance or contract for other clients and would keep them alongside this job. Your LLM work is demos, tutorials or chat prompting, or your focus is model training and research. How To Apply Apply in two minutes at the link, then take a short 6 minute Predictive Index assessment with the same email. Qualified applicants then do a recorded interview in English about systems they have shipped.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
+
+We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
+
+Our work sits at the intersection of:
+• Website strategy, design, and development
+• Search engine optimization built for long term compounding growth
+• Paid media tied directly to cost per acquisition and revenue
+• Analytics and reporting leadership can trust
+
+We are often brought in when:
+• A website redesign is overdue and revenue performance matters
+• SEO or PPC spend lacks accountability or clarity
+• Marketing data is inconsistent, incomplete, or unreliable
+• Internal teams need a strong external partner, not another vendor
+
+How we work:
+• Strategy before execution
+• Clear ownership and accountability
+• Fewer tools, cleaner data
+• Decisions driven by evidence, not opinions
+
+Who we work best with:
+• Teams focused on long term ROI over short term tactics
+
+Blacksmith Agency is intentionally selective.
+We are not built for churn, volume, or vanity metrics.
+
+If you are looking for:
+• A website that supports revenue, not just branding
+• Marketing channels that work together, not in silos
+• Clear answers to where growth is coming from and why
+
+That is the work we do.",https://do.linkedin.com/jobs/view/senior-ai-engineer-remote-santo-domingo-at-blacksmith-agency-4503235691,2027-03-22,
 Staff Backend Engineer – Python - Trabajo Remoto | REF310723,Full-time,Master's Degree,,República Dominicana,IT Services and IT Consulting,2026-12-09,2027-03-22,"En Baires Dev® llevamos 15 años liderando proyectos de tecnología para clientes como Google, Rolls-Royce y las startups más innovadoras de Silicon Valley. Actualmente, contamos con un equipo de 4000 profesionales conformado por el top 1% de la industria trabajando de forma remota desde más de 50 países. Al postularte a esta vacante, estarás dando el primer paso en un proceso que va más allá de lo convencional: Buscaremos conocer en profundidad tus habilidades, intereses y expectativas con el objetivo de realizar una búsqueda personalizada y encontrar el rol ideal para ti en Baires Dev. Staff Backend Engineer – Python en Baires Dev En este rol, aportarás expertise técnica profunda a los sistemas backend detrás de productos utilizados por millones de coleccionistas. Esta es una posición hands-on en la que tu criterio sobre arquitectura y diseño eleva directamente el estándar de todo el equipo. Esta es tu oportunidad de influir en la dirección técnica de los proyectos mientras te mantienes cerca del código. Lo Que Harás Diseñar y construir servicios backend sobre infraestructura serverless de AWS. Ser dueño de funcionalidades completas de principio a fin, desde el diseño hasta el despliegue. Diseñar microservicios y sistemas orientados a eventos que escalen de forma confiable. Contenerizar y orquestar servicios usando Docker, Kubernetes o ECS. Diseñar modelos de datos en Postgre SQL y Dynamo DB. Diseñar APIs consumidas por aplicaciones web y móviles. Lo Que Buscamos 8+ años de experiencia en ingeniería backend, con sólidos conocimientos de Python. Experiencia práctica con AWS Serverless (Lambda, SQS, SNS, Event Bridge, API Gateway). Background en Postgre SQL y Dynamo DB. Proficiencia en microservicios y arquitectura orientada a eventos. Experiencia con Docker, Kubernetes o ECS. Nivel avanzado de inglés. Deseable Familiaridad con infraestructura como código (CDK, Cloud Formation o Terraform). Exposición al mundo de coleccionables. Qué ofrecemos para que tu trabajo (y tu vida) sea más fácil: Trabajo 100% remoto: trabaja desde tu casa o donde quieras. Compensación en USD o en tu moneda local, como prefieras, muy por encima de la media del mercado. Hardware y software. Horarios flexibles Licencias por mater/paternidad, vacaciones y días festivos nacionales pagos. Ambiente laboral multicultural e innovador, perfecto para hacer amigos, colaborar y aprender de las personas más talentosas del mundo. Oportunidades de crecimiento y desarrollo profesional a través de mentorías y entrenamientos.¡Únete a nuestro equipo global!BD-PRIO-2026.",https://www.bairesdev.com/careers,https://www.linkedin.com/company/bairesdev,BairesDev,https://media.licdn.com/dms/image/v2/D4E0BAQGNvQASzrdL_w/company-logo_200_200/company-logo_200_200/0/1687874736484/bairesdev_logo?e=2147483647&v=beta&t=1x4m_AFUqlUMZRbye1rU_IE4xDg5VLZsJ8HB0tg4Svk,IT Services and IT Consulting,2009,Privately Held,https://www.bairesdev.com/,"San Francisco, California","BairesDev is your expert partner, working alongside you to build high-quality software — AI for the speed, top 1% engineers for the precision.
 
 We mean ""top 1%"" literally: we receive more than 2 million applications a year and hire fewer than 1% of them. That is the standard every engineer on your team has met — 4,000+ senior engineers across the Americas and the Caribbean, in 50 countries, working in your time zone.
@@ -5204,33 +5238,3 @@ Our business includes 3,200 retail service stations which stretch coast to coast
 We are playing a leadership role in the energy transition by providing our customers with the mobility and essential products they depend on, but with lower carbon intensity. Our Refinery was the first in North America to use existing infrastructure to manufacture renewable fuels, while our soon to be launched Ultra-fast Electric Vehicle charging network is positioned to meet emerging demand in British Columbia.",https://do.linkedin.com/jobs/view/aviation-technical-manager-at-parkland-corporation-4502134072,2027-03-17,"6000,00 US$
  -
  7500,00 US$"
-Scrum Master | Project Manager,Full-time,Master's Degree,,"Distrito Nacional, República Dominicana",Information Technology,2026-11-18,2027-03-17,"Buscamos un/a Scrum Master / Project Manager con experiencia en gestión y coordinación de proyectos tecnológicos bajo metodologías ágiles, capaz de liderar células multidisciplinarias, facilitar su ejecución y garantizar el cumplimiento de los entregables. El profesional deberá contar con experiencia en planificación, gestión de backlog, seguimiento de proyectos de desarrollo de software y coordinación entre equipos técnicos, funcionales y de negocio. Responsabilidades Planificar, coordinar y dar seguimiento a la ejecución de células de desarrollo ágiles. Gestionar el backlog, cronograma, prioridades, dependencias y entregables del proyecto. Facilitar ceremonias ágiles como Sprint Planning, Daily Scrum, Sprint Review y Retrospective. Identificar y remover impedimentos que afecten el cumplimiento de los objetivos. Coordinar actividades con equipos de Arquitectura, Infraestructura, Seguridad, Desarrollo y Negocio. Gestionar riesgos, conflictos y escalamiento de incidencias. Monitorear el avance del proyecto mediante métricas e indicadores de desempeño. Promover la comunicación efectiva y colaboración entre equipos multidisciplinarios. Dar seguimiento al cumplimiento de compromisos y estándares metodológicos. Impulsar prácticas de mejora continua y eficiencia en los procesos de trabajo. Requisitos indispensables Experiencia comprobable de 2 años o más en gestión de proyectos tecnológicos y/o Scrum Master. Conocimientos sólidos de Scrum y metodologías ágiles. Experiencia en planificación, seguimiento y gestión de proyectos de desarrollo de software. Experiencia facilitando ceremonias ágiles y gestionando equipos multidisciplinarios. Conocimientos del ciclo de vida de desarrollo de software (SDLC). Manejo de Jira, Azure Dev Ops o herramientas equivalentes. Capacidad de liderazgo, comunicación ejecutiva y resolución de conflictos. Experiencia en gestión de riesgos, dependencias y seguimiento de entregables. Conocimientos adicionales valorados: Conceptos de Dev Ops, CI/CD, arquitectura de microservicios y Open Shift, especialmente en proyectos de integración tecnológica. Desde 2012, en Consultec-TI impulsamos la evolución digital de empresas de banca, retail, salud, energía y gobierno en Latinoamérica. Creamos soluciones de IA, software, cloud y ciberseguridad que resuelven problemas reales. Aquí trabajarás en retos que importan, junto a equipos multiculturales que aprenden y crecen contigo.",servicios@consultec-ti.com,https://pa.linkedin.com/company/consultec-ti,Consultec-TI,https://www.consultec-ti.com/consultec-logo.png,Information Technology,,,https://www.consultec-ti.com,,"Consultec es una empresa de IT staff augmentation, desarrollo de software e inteligencia artificial con más de 20 años de experiencia. Ayudamos a empresas de Latinoamérica, Estados Unidos y el Caribe a escalar sus equipos tech y llevar la IA a producción.
-
-🧑💻 IT STAFF AUGMENTATION
-Más de 90 perfiles tech listos en un máximo de 10 días: desarrollo, QA, DevOps, datos, IA, UX/UI y más… Talento 100% Consultec, formado y respaldado por nosotros, en tu zona horaria: remoto, híbrido o por horas. Tu equipo crece; del resto nos ocupamos nosotros.
-
-🤖 IA ESTUDIO
-De la estrategia a la producción:
-▸ Estrategia y consultoría de IA: dónde invertir y con qué hoja de ruta.
-▸ Prototipos y POC con IA: valida en semanas antes de invertir en grande.
-▸ Agentes y automatización con IA: atiende, vende y opera más con el mismo equipo.
-▸ Datos para IA e inteligencia de negocios: datos confiables para decidir y alimentar la IA.
-▸ IA en producción: modelos y agentes estables, seguros y medidos.
-Agentes propios: Fidelia (banca), Aitor (seguros), Thiago (retail), Sonia (atención 24/7), Kairo (prospección comercial), Dania (talento humano) y más…
-
-🚀 SOFTWARE FACTORY CON IA
-Células de ingenieros potenciadas con IA para apps, portales, aplicaciones empresariales e integraciones, con ciberseguridad desde el diseño.
-
-🎯 TECH ADVISORY
-Consultoría en arquitectura cloud, modernización, APIs, datos, IA y ciberseguridad.
-
-🧑🏫 ACADEMIA CONSULTEC
-Formación en IA aplicada, cloud, ciberseguridad, DevOps y QA Automation. Más de 500 profesionales certificados.
-
-📊 +20 años · +300 proyectos · +160 expertos · +100 clientes
-🏢 Banca · Seguros · Telecom · Retail · Energía · Salud · Gobierno · Movilidad
-🌎 +15 países · Oficinas en México, Colombia, Venezuela, República Dominicana y Panamá
-🤝 Microsoft · AWS · Google Cloud · IBM · Oracle · Anthropic
-
-📩 servicios@consultec-ti.com
-Phone: +507 3877370",https://do.linkedin.com/jobs/view/scrum-master-project-manager-at-consultec-ti-corp-4501566056,2027-03-17,
